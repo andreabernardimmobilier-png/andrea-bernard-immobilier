@@ -1,6 +1,30 @@
 {
   "biens": [
     {
+      "titre": "Maison de plain-pied 97 m2 sur 973 m2 de terrain",
+      "type": "vente",
+      "statut": "Exclusivité",
+      "prix": "365 000 €",
+      "localisation": "PERIGNAT-LES-SARLIEVE · 63170",
+      "surface": "97 m²",
+      "surface_parcelle": "973 m²",
+      "chambres": "3",
+      "salles_de_bain": "",
+      "chauffage": "Pompe à chaleur",
+      "dpe": "",
+      "hors_marche": false,
+      "description": "EXCLUSIVITÉ – MAISON CONTEMPORAINE DE PLAIN-PIED À PÉRIGNAT-LÈS-SARLIÈVE (63170)\n\nNous sommes ravis de vous présenter cette superbe maison de plain-pied, construite en 2024, offrant 97 m² habitables et des prestations haut de gamme.\n\nDès les premiers instants, vous serez séduits par ses beaux volumes, son agencement fonctionnel et la qualité de ses équipements.\n\nElle se compose de :\n\n* Une belle pièce de vie lumineuse.\n* Une cuisine sur mesure signée OLEKSIAK.\n* Trois chambres disposant chacune de leur dressing.\n* Une grande salle de bains.\n* Un WC.\n* Un garage de 18 m², double en enfilade, équipé d’une porte motorisée.\n\nCôté confort, la maison bénéficie de prestations particulièrement soignées, avec notamment une climatisation gainable.\n\nÀ l’arrière de la maison, vous profiterez également d’un agréable espace extérieur comprenant une terrasse, une cuisine d’été et un WC, idéal pour partager de beaux moments en famille ou entre amis.\n\nUne construction récente de 2024, de plain-pied, alliant modernité, confort et qualité des prestations.\n\nUn bien qui mérite toute votre attention !\n\nPour obtenir davantage d’informations ou organiser une visite, nous vous invitons à nous contacter.",
+      "photo": "images/1795963272351-57BCA23A-02AC-4490-B212-71E481030771.png",
+      "photos": [
+        "images/1795963272351-57BCA23A-02AC-4490-B212-71E481030771.png",
+        "images/1795963275814-201AFAA9-7140-476E-8634-1457FBF204EE.png",
+        "images/1795963278880-8299622D-13CC-4290-912B-51B0BE094138.png",
+        "images/1795963281639-C20ED12D-2546-4E9B-AD08-A6E32D400B43.png",
+        "images/1795963284678-B333EF58-00BF-4ADC-8CDF-678E9374B3CB.png",
+        "images/1795963287223-E874BA72-1E97-4EEA-9F47-97FCA1453FF9.png"
+      ]
+    },
+    {
       "titre": "Maison de plain-pied 90 m2 hors d’eau hors d’air",
       "type": "vente",
       "statut": "Exclusivité",
