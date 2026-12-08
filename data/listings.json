@@ -1,6 +1,32 @@
 {
   "biens": [
     {
+      "titre": "Maison de ville 65 m2 - Parking - Terrasse",
+      "type": "vente",
+      "statut": "Exclusivité",
+      "prix": "139 990 €",
+      "localisation": "PONT DU CHÂTEAU · 63430",
+      "surface": "65 m²",
+      "surface_parcelle": "409 m²",
+      "chambres": "2",
+      "salles_de_bain": "1",
+      "chauffage": "Électrique",
+      "dpe": "F",
+      "hors_marche": false,
+      "description": "L’agence Andrea Bernard Immobilier vous propose en exclusivité, idéalement située au coeur du bourg de Pont-du-Château, cette charmante maison de 65 m² habitables saura vous séduire par son environnement et surtout par sa magnifique vue dégagée sur l’Allier et les montagnes environnantes.\n\nElle se compose d’une agréable pièce de vie, de deux chambres, ainsi que d’une salle d’eau.\n\nUn grenier aménagé vient compléter l’ensemble et offre un espace supplémentaire pouvant accueillir un bureau ou une troisième chambre selon vos besoins.\n\nÀ l’extérieur, vous profiterez de deux terrasses et d’une parcelle de terrain d’environ 400 m², permettant de profiter pleinement du panorama et des beaux jours.\n\nLa propriété dispose également d’une place de stationnement privative et d’une cave.\n\nQuelques travaux de rafraîchissement ainsi qu’une amélioration de l’isolation sont à prévoir, laissant la possibilité de personnaliser cette maison et de révéler tout son potentiel.\n\nUn bien plein de charme, bénéficiant d’un cadre privilégié et d’une vue remarquable, à seulement 5 minutes à pied du centre ville.\n\nMontant estimé des dépenses annuelles d'énergie pour un usage standard : entre [1930 €] et [2650 €] par an. Prix moyens des énergies indexés sur l'année [2021] (abonnements compris).",
+      "photo": "images/1796755626419-8B7CB575-FBFC-4595-A9A2-A72F6EB28F4A.png",
+      "photos": [
+        "images/1796755626419-8B7CB575-FBFC-4595-A9A2-A72F6EB28F4A.png",
+        "images/1796755629917-D5D79923-2050-4310-9EB9-D07150D4EA07.png",
+        "images/1796755632514-68D79EC1-9C1A-494B-95D5-7AE8DD573448.png",
+        "images/1796755635480-AA7C6466-FE9F-4322-AA0B-EE366A93D221.png",
+        "images/1796755638191-07A1BE0F-EE93-4897-BCF0-187D7A28AC2A.png",
+        "images/1796755643091-E3246FEB-052E-428D-8401-56C071672652.png",
+        "images/1796755645543-459D44E6-E692-47E9-859F-6B2887356604.png",
+        "images/1796755648520-EDE00FC7-5DB4-456D-9FC0-958B8C8F3086.png"
+      ]
+    },
+    {
       "titre": "Maison de plain-pied 97 m2 sur 973 m2 de terrain",
       "type": "vente",
       "statut": "Exclusivité",
