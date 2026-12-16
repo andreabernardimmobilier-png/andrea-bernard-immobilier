@@ -1,6 +1,26 @@
 {
   "biens": [
     {
+      "titre": "Murs commerciaux - Hypercentre - Jaude",
+      "type": "vente",
+      "statut": "Exclusivité",
+      "prix": "299 990 €",
+      "localisation": "CLERMONT FERRAND · 63000",
+      "surface": "90 m²",
+      "surface_parcelle": "",
+      "chambres": "",
+      "salles_de_bain": "",
+      "chauffage": "Pompe à chaleur",
+      "dpe": "",
+      "hors_marche": false,
+      "description": "EXCLUSIVITÉ – MURS COMMERCIAUX À VENDRE – CLERMONT-FERRAND HYPERCENTRE – 299 990 €\n\nEmplacement numéro 1 – À deux pas de la Place de Jaude, Rue Eugène Gilbert.\n\nInstallez votre activité au cœur de Clermont-Ferrand, à proximité immédiate de la Place de Jaude, dans ces murs commerciaux d’exception d’environ 90 m², entièrement refaits à neuf.\n\nLes points forts :\n\n* 65 m² en rez-de-chaussée lumineux avec belles vitrines sur rue.\n* 25 m² en mezzanine vitrée, idéale pour une salle de réunion ou un bureau de direction.\n* Prestations modernes avec cloisons en verre.\n* Local clé en main, aucun travaux à prévoir.\n* Emplacement numéro 1 : accès immédiat au tramway, aux parkings et aux commerces.\n\nUn emplacement premium, idéal pour accueillir une agence, un cabinet libéral ou des bureaux tertiaires.\n\nPrix de vente : 299 990 €\n\n📩 Contactez-nous pour davantage d’informations ou organiser une visite.",
+      "photo": "images/1797447838811-B2905E6D-37BD-4BA1-BE94-66033AEFB2BE.png",
+      "photos": [
+        "images/1797447838811-B2905E6D-37BD-4BA1-BE94-66033AEFB2BE.png",
+        "images/1797447841633-4430B23D-6F0C-49A1-99B9-1C06A7AC8D24.png"
+      ]
+    },
+    {
       "titre": "Murs commerciaux - Hypercentre Clermont-Ferrand",
       "type": "vente",
       "statut": "Exclusivité",
